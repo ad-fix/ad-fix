@@ -1,17 +1,17 @@
-# Hi, I'm Adrian 👋
+# Hi, I'm Adrian 
 
 I'm an **Applied Mathematics & Computer Science** student at UC San Diego, passionate about machine learning, systems programming, and building things that work at a low level.
 
 ---
 
-### 🧠 What I'm Working On
+### What I'm Working On
 - Research in **generative AI** and its effects on learning and cognition @ UCSD
 - Exploring **deep learning** and computer vision with PyTorch
 - Building systems-level projects in **C** and **Python**
 
 ---
 
-### 🛠️ Tech Stack
+### Tech Stack
 
 **Languages**
 ![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
@@ -31,15 +31,6 @@ I'm an **Applied Mathematics & Computer Science** student at UC San Diego, passi
 
 ---
 
-### 📌 Featured Projects
-
-| Project | Description | Tech |
-|---|---|---|
-| [custom-shell](https://github.com/ad-fix/custom-shell) | A Unix-like shell built from scratch with process management, piping, and I/O redirection | C |
-| [enigma-machine](https://github.com/ad-fix/enigma-machine) | A software simulation of the WWII Enigma cipher machine | C |
-
----
-
 ### 📚 Education
 **B.S. Applied Mathematics & Computer Science** — UC San Diego (Expected 2028)
 
@@ -48,3 +39,4 @@ I'm an **Applied Mathematics & Computer Science** student at UC San Diego, passi
 ### 📫 Reach Me
 - 📧 adn7296@gmail.com
 - 💼 [LinkedIn](www.linkedin.com/in/adrian-nazzal-992992372)
+
